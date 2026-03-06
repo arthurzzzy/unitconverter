@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Unit Converter</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark">
+
+<div class="app">
+
+<header>
+
+<h1 id="title">Unit Converter</h1>
+
+<div class="controls">
+
+<select id="language">
+<option value="en">🇺🇸 English</option>
+<option value="pt">🇧🇷 Português</option>
+<option value="es">🇪🇸 Español</option>
+<option value="fr">🇫🇷 Français</option>
+<option value="ru">🇷🇺 Русский</option>
+</select>
+
+<button onclick="toggleTheme()">🌓</button>
+
+</div>
+
+</header>
+
+<div class="converter">
+
+<select id="type"></select>
+
+<input type="number" id="inputValue" placeholder="Value">
+
+<select id="from"></select>
+
+<select id="to"></select>
+
+<button onclick="convert()" id="convertBtn">
+Convert
+</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
